@@ -22,6 +22,15 @@ cd fullstack-javascript-project-98
 
 ## Uso
 
+### Juego: Verificación de paridad (`brain-even`)
+
+```bash
+brain-even
+```
+
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/o1Gqbf2l6CFQoL9Q)
+
+
 <!-- Agregue ejemplos de ejecución y una grabación de asciinema: esto es lo que miran los empleadores -->
 
 ---
